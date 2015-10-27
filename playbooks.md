@@ -30,14 +30,14 @@ ansible-playbook -i input/hosts mclag.all.p.yaml
 
 #### Generate configurations
 **mclag.all.p.yaml** - Generate MC-LAG configuration for all devices, leverage mclag.agg.p.yaml and mclag.access.p.yaml.
->Result will be copy in **config/maclag**
+>Result will be copy in **config/mclag**
 
 #### Push and Commit configurations
  **mclag.all.commit.p.yaml** - Generate, Push and Commit all MCLAG Configuration  
 **mclag.commit.p.yaml** - Push and Commit all MC-LAG configuration previously generated
 
 #### Supporting playbooks
-**mclag.access.p.yaml** - Generate config fragments from roles  for all access device in MC-LAG mode  
+**mclag.access.p.yaml** - Generate config fragments from roles for all access device in MC-LAG mode  
 **mclag.agg.p.yaml** - Generate config fragments from roles for all aggregation device in MC-LAG mode  
 **mclag.assemble.p.yaml** - Group together all fragments of configuration generated so far  
  **mclag.make_clean.p.yaml** - Cleanup internal tmp directories
