@@ -1,7 +1,7 @@
 
 ## Dependencies
 - Python 2.7
-- Ansible 1.5 or later
+- Ansible 1.7 or later
 - Junos py-junos-eznc
 - Junos Module for Ansible
 - Defconf ver 0.2.0 or later
@@ -14,7 +14,7 @@ sudo apt-get install python-pip python-dev python-lxml git -y
 sudo pip install PyYAML jinja2 paramiko junos-eznc defconf
 sudo pip install ansible
 sudo ansible-galaxy install Juniper.junos
-git clone <Insert URL>
+git clone https://github.com/JNPRAutomate/junos-babel2.git
 ```
 
 ## Use Vagrant and the NetDevOps VM
