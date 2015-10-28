@@ -33,7 +33,6 @@ You'll need to modify
 
 >Make sure you can ping and access all devices
 
-
 #### 1 - Re-generate variables files
 ```
 python babel2.py

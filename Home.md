@@ -10,9 +10,9 @@ Babel2 takes inputs independent of the network architecture and is able to gener
 configuration files for Junos Fusion Datacenter and MC-LAG Fabric:
 
 These independent inputs are provided via 3 main files
- - [hosts] Standard Ansible Inventory File [[example]](https://github.com/JNPRAutomate/junos-babel2/blob/master/input/hosts)
- - [topology.yaml] List of all physical connections [[example]](https://github.com/JNPRAutomate/junos-babel2/blob/master/input/topology.yaml)
- - [configuration.yaml] All information regarding L2 Networks that needs to be deploy [[example]](https://github.com/JNPRAutomate/junos-babel2/blob/master/input/configuration.yaml)
+ - [hosts] Standard Ansible Inventory File [example](https://github.com/JNPRAutomate/junos-babel2/blob/master/input/hosts)
+ - [topology.yaml] List of all physical connections [example](https://github.com/JNPRAutomate/junos-babel2/blob/master/input/topology.yaml)
+ - [configuration.yaml] All information regarding L2 Networks that needs to be deploy [example](https://github.com/JNPRAutomate/junos-babel2/blob/master/input/configuration.yaml)
 input files structure is explained [in the Wiki](https://github.com/JNPRAutomate/junos-babel2/wiki/input-files)
 
 Based on these information, Babel2 will dynamically generate Ansible variables file that are matching pre-defined templates for Junos Fusion Datacenter and MC-LAG.   
