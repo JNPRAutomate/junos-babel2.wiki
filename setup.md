@@ -28,7 +28,7 @@ In addition to the 3 main inputs files located under [input/](https://github.com
 
 You'll need to modify
 
- - Management Ip address for each device inside host_vars/<device>/main.yaml.   The folder name need to match the name in the inventory file
+ - Management Ip address for each device inside host_vars/*device*/main.yaml.   The folder name need to match the name in the inventory file
  - Global Variables file [groups_var/all.yaml](https://github.com/JNPRAutomate/junos-babel2/blob/master/group_vars/all.yaml). it contains all information necessary to configure the device management (DNS, NTP, etc ...)
 
 >Make sure you can ping and access all devices
