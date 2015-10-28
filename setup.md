@@ -22,7 +22,7 @@ Newly generated configurations file with your modification will be available in 
 
 # Starting Guide
 
-In order to generate and push configuration to real devices you'll need to Customize few more files
+In order to generate and push configuration to real devices you'll need to customize few more files
 
 In addition to the 3 main inputs files located under [input/](https://github.com/JNPRAutomate/junos-babel2/tree/master/input)
 
@@ -45,4 +45,6 @@ For MC-LAG : ansible-playbook -i input/hosts mclag.all.p.yaml
 For JFD : ansible-playbook -i input/hosts jfd.all.p.yaml
 ```
 
-Please refer to the [list of playbooks](https://github.com/JNPRAutomate/junos-babel2/wiki/playbooks) 
+Please refer to
+- the [list of playbooks](https://github.com/JNPRAutomate/junos-babel2/wiki/playbooks)
+- the [list of roles](https://github.com/JNPRAutomate/junos-babel2/wiki/roles)
